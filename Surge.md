@@ -35,3 +35,12 @@ The minimum amount of time between each surge start. Should be greater than surg
 
 The maximum amount of time that surge can be engaged. Lower values can give less power. Higher values can cause issues in extreme situations. This has a low level of importance since one of the fault conditions will usually end the surge cycle early.
 
+<a name="tips" />
+
+## Tips
+* If the board is clicking and the surge cycle on the APPUI page is <0.030s your start conditions are too sensitive. Try increasing the start angle speed or differential limit.
+* Surge is too aggressive. Lower the current margin.
+* To practice surging or just trying to activate it to get it tuned I recommend focusing on lifting the tail rather than pushing down on the nose.
+* To get the most out of your surge you have to practice committing your weight to the front footpad so it lifts slower.
+* Take care when surging at low battery. It can have less power than you expect.
+
