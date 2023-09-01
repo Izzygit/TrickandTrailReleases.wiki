@@ -1,5 +1,6 @@
 # Surge
 1. <a href="#what">What does surge do?</a>
+1. <a href="#why">What is beneficial about surge?</a>
 1. <a href="#parameters">Parameters</a>
 1. <a href="#tips">Tips</a>
 
@@ -8,6 +9,14 @@
 
 ## What does surge do?
 Surge is when the board gives you maximum motor output. The trigger to activate surge is a quick nose dip (pitch differential). When surge is activated it will push the nose up as quickly as possible and will end from a variety of conditions including pitch, current demand, and traction control.
+
+<a name="why" />
+
+## What is beneficial about surge?
+* When trail riding, hitting objects can cause the nose to dip suddenly. Surge can react faster and harder than the normal control loop to keep you from nose diving.
+* Surge can be activated purposefully to get over objects or curb nudge.
+* Surge can be used at speed to feel how much extra duty is available. 
+* Activating surge provides a fun boosty feeling.
 
 <a name="parameters" />
 
