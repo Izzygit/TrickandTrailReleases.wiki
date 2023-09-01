@@ -3,7 +3,6 @@
 1. <a href="#purpose">How is Trick and Trail Package different?</a>
 1. <a href="#why">How does this effect the ride</a>
 1. <a href="#unsupported">What does this package not have?</a>
-1. <a href="#how">this?</a>
 
 <a name="what" />
 
@@ -49,5 +48,3 @@ While many features from Float Package are include some are not. Here are those 
 * I term and I filter
 * Throttle and brake scaling. Perhaps in the future.
 * App Quicksave. Perhaps in the future.
-
-Learn more about [[How It Works]] and [[How To Use]].
