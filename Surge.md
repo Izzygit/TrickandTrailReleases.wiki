@@ -38,7 +38,7 @@ The maximum amount of time that surge can be engaged. Lower values can give less
 <a name="tips" />
 
 ## Tips
-* If the board is clicking and the surge cycle on the APPUI page is <0.030s your start conditions are too sensitive. Try increasing the start angle speed or differential limit.
+* If the board is clicking and the surge duration on the APPUI page is <0.030s your start conditions are too sensitive. Try increasing the start angle speed or differential limit.
 * Surge is too aggressive. Lower the current margin.
 * To practice surging or just trying to activate it to get it tuned I recommend focusing on lifting the tail rather than pushing down on the nose.
 * To get the most out of your surge you have to practice committing your weight to the front footpad so it lifts slower.
