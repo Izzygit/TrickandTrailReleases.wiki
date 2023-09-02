@@ -50,3 +50,5 @@ A Kalman filter is a secondary filter that can be used to eliminate board vibrat
 <a name="tips" />
 
 ## Tips
+* If you specify a large current difference between two pitches that are very close together you can get board vibration. In the extreme this cannot be fixed. For instance, if you want 1A at 1 degrees and then 100A at 1.5 degrees. This is too sensitive and the high ramp rate will cause the board to pop back and forth between 1 and 1.5 degrees. In less extreme cases this can be smoothed by adjusting the Kalman filter factors. Throttle curves with reasonable values will likely not need filtering.
+* 
