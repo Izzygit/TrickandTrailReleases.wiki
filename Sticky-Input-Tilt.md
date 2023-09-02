@@ -23,11 +23,13 @@ This feature allows you to use your remote to set two persistent nose up and nos
 <a name="how" />
 
 ## How does sticky tilt work?
-Sticky tilt engages as the throttle reaches the center position after a throttle action. This allows you to flick the throttle in the direction you want to tilt. Pushing the throttle in the opposite direction of the sticky tilt value will disengage sticky tilt.
+When sticky tilt is enabled, it constantly monitors the remote throttle. When the throttle acts, the maximum throttle value is recorded before the throttle returns to center. Sticky tilt engages as the throttle reaches the center position if the throttle did not hit it's maximum value. This allows you to flick or quickly push the throttle in the direction you want to tilt. This action allows for quick and predictable engagement of sticky tilt value 1. Whether you push the throttle in the positive or negative direction determines if the board will nose up or nose down.
 
-There is a second sticky value that is higher than the first. When sticky tilt is engaged at the first value you can flick the throttle in the direction of the sticky tilt value to move it to the second value and visa versa. Moving the throttle in the opposite direction will still end sticky tilt no matter which value you are at.
+Once sticky tilt value 1 is activated, the angle can be increased to sticky tilt value 2 by performing the same throttle action. Performing the action once again will return to value 1 and so on. 
 
-Sticky tilt will not switch values if the motor is pulling more battery amps than the hold current specifies, and you are at the higher sticky tilt value. This helps to avoid nose dives and tail dives from user error.
+If the throttle is push in the opposite direction from the throttle direction that engaged sticky tilt value 1 or 2, sticky tilt will immediately cease without waiting for the throttle to return to center. This allows for quick transitions. Sticky tilt will wait for the throttle to return to center before allowing sticky tilt to re-engage to avoid bouncing back and forth between positive and negative tilt.
+ 
+Sticky tilt will not switch between values 1 and 2 if the motor is drawing more battery amps than the hold current specifies, and you are at the higher sticky tilt value. This helps to avoid nose dives and tail dives from user error.
 
 If the throttle reaches max while pushing it in the direction of sticky tilt value, it will not switch sticky tilt values. This means that if you are going downhill at sticky value 6.0, and you want to throttle to max (i.e. 10) for a quick drop, you will then return to 6.0 when you throttle down, and not switch to 3.0.
 
