@@ -1,4 +1,4 @@
-# Trick and Trail Releases
+# Trick and Trail VESC Package
 1. <a href="#what">What Is Trick and Trail Package?</a>
 1. <a href="#purpose">How is Trick and Trail Package different?</a>
 1. <a href="#why">How does this effect the ride</a>
