@@ -1,3 +1,5 @@
+<img src="https://github.com/Izzygit/TrickandTrailReleases/assets/126716104/13087f75-0efc-4c5b-9887-fb92d676e6d3" width="500" img align="right">
+
 # Surge
 1. <a href="#what">What does surge do?</a>
 1. <a href="#why">What is beneficial about surge?</a>
