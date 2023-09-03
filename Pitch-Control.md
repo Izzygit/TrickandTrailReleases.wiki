@@ -21,6 +21,10 @@ The pitch of the board is the primary throttle and brake control. A series of po
 * Higher pitch angles and current demands are not limited by the settings at lower pitch angles.
 * The ability to easily mimic popular Onewheel XR shapes like mission
 
+<figure><img src="https://github.com/Izzygit/TrickandTrailReleases/assets/126716104/3ed625c8-22ba-45df-9ce8-b78ef2fdd18f" width="500">
+
+<em>Throttle curve from settings shown above.</em>
+
 <a name="parameters" />
 
 ## Parameters
