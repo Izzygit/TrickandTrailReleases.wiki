@@ -1,9 +1,11 @@
+<img src="https://github.com/Izzygit/TrickandTrailReleases/assets/126716104/4c1724ed-5db2-4276-a9f6-7935d4461a87" width="500" img align="right">
+
 # Pitch Control
+
 1. <a href="#what">How does pitch control work?</a>
 1. <a href="#why">What is beneficial about surge?</a>
 1. <a href="#parameters">Parameters</a>
 1. <a href="#tips">Tips</a>
-
 
 <a name="what" />
 
@@ -50,5 +52,8 @@ A Kalman filter is a secondary filter that can be used to eliminate board vibrat
 <a name="tips" />
 
 ## Tips
+* When initially setting up a custom curve it can be beneficial to start with a liner curve following something like kp 20. (i.e kp0=20, (.1, 2A), (.4, 8A), (.6, 12A), (1, 20A)... etc. Then the values can be raised and lowered empirically to get the right feel.
+* Another method to set up a new custom curve is to start with just kp0 and one point. (i.e kp0=5, (3,135A)) After establishing where you would like the one point you can move it to Pitch 2 and insert a new point between that and kp0. Continue until you have your ideal curve.
+* A spreadsheet is provided [here](https://github.com/Izzygit/TrickandTrailReleases/tree/main/tools) to help visualize and compare throttle curves. 
 * If you specify a large current difference between two pitches that are very close together you can get board vibration. In the extreme this cannot be fixed. For instance, if you want 1A at 1 degrees and then 100A at 1.5 degrees. This is too sensitive and the high ramp rate will cause the board to pop back and forth between 1 and 1.5 degrees. In less extreme cases this can be smoothed by adjusting the Kalman filter factors. Throttle curves with reasonable values will likely not need filtering.
-* 
+* A spreadsheet is provided [here](https://github.com/Izzygit/TrickandTrailReleases/tree/main/tools) to help visualize how the Kalman filter applies to real data. You can record and paste your own data in by recording RT Data. Copy in the time, pitch, and gyro y information.
