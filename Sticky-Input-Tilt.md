@@ -1,3 +1,5 @@
+<img src="https://github.com/Izzygit/TrickandTrailReleases/assets/126716104/37215b31-c6df-499b-a59e-da8ee1584354" width="500" img align="right">
+
 # Sticky Input Tilt
 1. <a href="#what">What does sticky tilt do?</a>
 1. <a href="#why">What is beneficial about sticky tilt?</a>
