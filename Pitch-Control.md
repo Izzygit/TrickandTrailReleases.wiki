@@ -45,13 +45,7 @@ Kp Rate is a proportional value that is applied to act opposite the pitch gyro. 
 A Mahoney filter is the primary filter that modifies IMU values to be more stable. 2.0 is the standard proportional factor. Values higher will make the IMU more sensitive and twitchy. Lower values can make the board reaction feel dampened and delayed. 
 
 ### Kalman Factor 1 (-)
-A Kalman filter is a secondary filter that can be used to eliminate board vibration. Factor 1 applies more weight to the pitch angle so that the filtered value will match the unfiltered pitch angle more closely. This factor acts with factor 2 and against factor 3.
-
-### Kalman Factor 2 (-)
-A Kalman filter is a secondary filter that can be used to eliminate board vibration. Factor 2 applies more weight to the pitch gyro so that the filtered value will match the unfiltered pitch angle more closely. This factor acts with factor 1 and against factor 3.
-
-### Kalman Factor 3 (-)
-A Kalman filter is a secondary filter that can be used to eliminate board vibration. Factor 3 applies uncertainty to the measured pitch angle and pitch gyro values. Higher values will smooth board vibration but values too high will cause a noticeable delay in board reaction. This factor acts against factors 1 and 2.
+A secondary filter applied to the pitch to mitigate board vibration. Higher values will more closely match the actual IMU pitch. Lower values will reduce vibration with very low values causing a noticeable decrease in responsiveness.
 
 <a name="tips" />
 
@@ -59,5 +53,4 @@ A Kalman filter is a secondary filter that can be used to eliminate board vibrat
 * When initially setting up a custom curve it can be beneficial to start with a liner curve following something like kp 20. (i.e kp0=20, (.1, 2A), (.4, 8A), (.6, 12A), (1, 20A)... etc. Then the values can be raised and lowered empirically to get the right feel.
 * Another method to set up a new custom curve is to start with just kp0 and one point. (i.e kp0=5, (3,135A)) After establishing where you would like the one point you can move it to Pitch 2 and insert a new point between that and kp0. Continue until you have your ideal curve.
 * A spreadsheet is provided [here](https://github.com/Izzygit/TrickandTrailReleases/tree/main/tools) to help visualize and compare throttle curves. 
-* If you specify a large current difference between two pitches that are very close together you can get board vibration. In the extreme this cannot be fixed. For instance, if you want 1A at 1 degrees and then 100A at 1.5 degrees. This is too sensitive and the high ramp rate will cause the board to pop back and forth between 1 and 1.5 degrees. In less extreme cases this can be smoothed by adjusting the Kalman filter factors. Throttle curves with reasonable values will likely not need filtering.
-* A spreadsheet is provided [here](https://github.com/Izzygit/TrickandTrailReleases/tree/main/tools) to help visualize how the Kalman filter applies to real data. You can record and paste your own data in by recording RT Data. Copy in the time, pitch, and gyro y information.
+* If you specify a large current difference between two pitches that are very close together you can get board vibration. In the extreme this cannot be fixed. For instance, if you want 1A at 1 degrees and then 100A at 1.5 degrees. This is too sensitive and the high ramp rate will cause the board to pop back and forth between 1 and 1.5 degrees. In less extreme cases this can be smoothed by adjusting the pitch filter factor. Throttle curves with reasonable values will likely not need filtering.
