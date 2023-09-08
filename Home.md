@@ -1,4 +1,5 @@
 # Trick and Trail VESC Package
+by Mike Silberstein (send questions, comments, requests to izzyvesc@gmail.com)
 1. <a href="#what">What Is Trick and Trail Package?</a>
 1. <a href="#purpose">How is Trick and Trail Package different?</a>
 1. <a href="#why">How does this effect the ride</a>
