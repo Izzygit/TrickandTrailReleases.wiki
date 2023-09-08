@@ -1,4 +1,4 @@
-# Trick and Trail Setup Guide for Test 2
+# Trick and Trail Setup Guide
 ## Preface: 
 My goal with this package is to provide the user the ability to tune the board in a more advanced way, but this comes with drawbacks. It is possible to make a Pitch tune that is not ridable. For instance, if you input max motor current (100A for the floatwheel) at .5 degree pitch angle it’s going to be way to sensitive. Similarly, if you tune 20A at .5 degree pitch and 100A at 1 degree, this slope will be too steep. 
 
