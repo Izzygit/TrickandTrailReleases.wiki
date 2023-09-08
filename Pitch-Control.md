@@ -44,7 +44,7 @@ Kp Rate is a proportional value that is applied to act opposite the pitch gyro. 
 ### Mahoney Kp (-)
 A Mahoney filter is the primary filter that modifies IMU values to be more stable. 2.0 is the standard proportional factor. Values higher will make the IMU more sensitive and twitchy. Lower values can make the board reaction feel dampened and delayed. 
 
-### Kalman Factor 1 (-)
+### Pitch Filter (Hz)
 A secondary filter applied to the pitch to mitigate board vibration. Higher values will more closely match the actual IMU pitch. Lower values will reduce vibration with very low values causing a noticeable decrease in responsiveness.
 
 <a name="tips" />
