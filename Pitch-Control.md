@@ -42,10 +42,19 @@ These are the current demands associated with Pitch 1-6. Together the Pitch and 
 Kp Rate is a proportional value that is applied to act opposite the pitch gyro. The pitch gyro monitors the rate that the pitch is changing. The Kp Rate is multiplied by the negative of the pitch gyro to add more stability to the board.
 
 ### Mahoney Kp (-)
-A Mahoney filter is the primary filter that modifies IMU values to be more stable. 2.0 is the standard proportional factor. Values higher will make the IMU more sensitive and twitchy. Lower values can make the board reaction feel dampened and delayed. 
+A Mahoney filter is the primary filter that modifies IMU values to be more stable and usable to control the board. Most of the Mahoney settings are in App Cfg->IMU, but this is the main factor that you will want to tune. 2.0 is the standard proportional factor. Values higher will make the IMU more sensitive and twitchy. Lower values can make the board reaction feel dampened and delayed. 
 
-### Pitch Filter (Hz)
-A secondary filter applied to the pitch to mitigate board vibration. Higher values will more closely match the actual IMU pitch. Lower values will reduce vibration with very low values causing a noticeable decrease in responsiveness.
+### Low Pass Pitch Filter (Hz)
+A secondary filter applied to the pitch to mitigate board vibration. Higher values will more closely match the actual IMU pitch. Lower values will reduce vibration with very low values (less than 10 Hz) causing a noticeable decrease in responsiveness.
+
+### Kalman Factor 1 (-)
+A Kalman filter is the final pitch filter that will smooth out any remaining board vibration like a final polish. Factor 1 applies more weight to the pitch angle so that the filtered value will match the unfiltered pitch angle more closely. This factor acts with factor 2 and against factor 3.
+
+### Kalman Factor 2 (-)
+Factor 2 applies more weight to the pitch gyro so that the filtered value will match the unfiltered pitch angle more closely. This factor acts with factor 1 and against factor 3.
+
+### Kalman Factor 3 (-)
+Factor 3 applies uncertainty to the measured pitch angle and pitch gyro values. Higher values (in relative proportion to factor 1 and 2) will smooth board vibration but values too high will cause a noticeable delay in board reaction. This factor acts against factors 1 and 2.
 
 <a name="tips" />
 
