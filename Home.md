@@ -8,7 +8,7 @@ by Mike Silberstein (send questions, comments, requests to izzyvesc@gmail.com)
 <a name="what" />
 
 ## What Is Trick and Trail Package?
-Trick and Trail Package was developed based on Float Package 1.2 by Surfdado and Niko. It departs from the traditional PID control scheme that is rooted in the original balance robot design. This paradigm is replaced with a user defined, current output curve that is based on board pitch. This allows for a potentially infinite number of throttle/braking curves that gives the user the ability to truly tune the board how they want. In addition, there are modifiers for roll, surge, and traction control to provide the best possible performance for the nastiest tricks and the dirtiest trails.
+Trick and Trail Package was developed based on Float Package 1.2 by Surfdado and Niko. It departs from the traditional PID control scheme that is rooted in the balance robot design. This is replaced with a user defined, current output curve that is based on board pitch. This allows for an infinite number of throttle/braking curves that gives the user the ability to truly tune the board how they want. In addition, there are modifiers for roll, surge, and traction control to provide the best possible performance for the nastiest tricks and the dirtiest trails.
 
 #### Features
 
