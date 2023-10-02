@@ -12,7 +12,7 @@ The result will generally be board vibration. This is when the board bounces bac
 1. Good practice with new code is to start the board with your hands first by pushing the footpads with either hand to level and start it. Give it a little acceleration in either direction. It should not be jittery or jumpy.
         
 ## Pitch Tune
-1. Try the default tune first. Surge, traction control and roll control are disabled by default for this version so you can set things up progressively.
+1. Try the default tune first.
 1. Mess around with the tune to get it where you like it in TNT Cfg -> Pitch. 
     * The tune that is default only uses Kp0, Pitch 1, Pitch 1 Current, Pitch2, and Pitch 2 Current. Even though there are 6 points, most tunes can be defined with fewer points.
     * I find that keeping Kp0 and Pitch 1 Current low is more like the XR’s mission.
