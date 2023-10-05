@@ -5,7 +5,7 @@ My goal with this package is to provide the user the ability to tune the board i
 The result will generally be board vibration. This is when the board bounces back and forth between over and under reacting at a fast rate. Not particularly dangerous but annoying. You will be able to filter out vibration but you should be aware that it could happen and why.
 
 ## Loading
-1. Load up the VESC package. Download from the github folder and Load Custom in VESC Packages.
+1. Load up the VESC package. Go to Packages, Update Archive, and install the package.
 1. You may have to disconnect and reconnect to load the new custom config.
 1. Check the Safety Tiltback, Startup, Stop, and Specs and change the settings as needed. 
     * In particular, check the High and Low Voltage Threshold and the Loop Hertz on the Specs tab to make sure they are compatible with your board.
