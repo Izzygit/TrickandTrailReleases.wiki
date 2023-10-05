@@ -62,7 +62,7 @@ The result will generally be board vibration. This is when the board bounces bac
 1. If all is working well, you can now check the Wheelslip Acceleration Trigger. 
     * You will see on APPUI debug, Wheelslip Start Accel, which indicates the acceleration that started wheel slip. 
     * This Wheelslip Start Accel value is based on Wheelslip Acceleration Trigger, scaled at low speed by Wheelslip Low Erpm Scaler and Scale ERPM. These are the values you are looking to tune.
-    * On APPUI under debug you will see Start ERPM Factor which is the value that is multiplied by Wheelslip Acceleration Trigger based on Wheelslip Low Erpm Scaler and Scale ERP.
+    * On APPUI under debug you will see Start ERPM Factor which is the value that is multiplied by Wheelslip Acceleration Trigger based on Wheelslip Low ERPM Scaler and Scale ERPM.
     * Starting at various speeds, accelerate as fast as possible. If traction control engages when it shouldn’t, you will hear the motor click. 
     * Look at your debug values and tune Wheelslip Acceleration Trigger, Wheelslip Low Erpm Scaler and Scale ERPM as needed so that traction control does not engage during normal acceleration. Default tune is based on 15s hypercore.
     * If these values are tuned so that it is too hard to enter traction control you could end up with a delayed traction control reaction which is not safe to ride. I found that with a 15s hypercore I could hit an acceleration of 25, so I tuned my start condition for 35. If I were to tune it to 100 that would be dangerous. 
