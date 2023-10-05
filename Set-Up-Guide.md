@@ -14,12 +14,12 @@ The result will generally be board vibration. This is when the board bounces bac
 ## Pitch Tune
 1. Try the default tune first.
 1. Mess around with the tune to get it where you like it in TNT Cfg -> Pitch. 
-    * The tune that is default only uses Kp0, Pitch 1, Pitch 1 Current, Pitch2, and Pitch 2 Current. Even though there are 6 points, most tunes can be defined with fewer points.
-    * I find that keeping Kp0 and Pitch 1 Current low is more like the XR’s mission.
+    * The tune that is default only uses Kp0 and 3 points. Even though there are 6 points, most tunes can be defined with fewer points.
+    * I find that keeping Kp0 and Pitch 1 Current low is more like the XR’s mission. It also prevents the board from being jittery on challenging downhill sections.
     * To make it stiffer close to the set point increase Kp0 and Pitch 1 Current. Pitch 1 Current will have more influence than Kp0.
-    * To make it looser close to the setpoint you can decrease Kp0 and Pitch 1 Current. If they are already low you can increase Pitch 1.
-    * To make less nose dip at high demand decrease Pitch 2 (better for trails).
-    * To loosen the tune at high demand increase Pitch 2 (better for tricks).
+    * To make it looser close to the set point you can decrease Kp0 and Pitch 1 Current. If they are already low you can increase Pitch 1.
+    * Pitch 2 and pitch 2 current on the default tune will have a large effect on how tight the tune feels for medium demand riding. Try increasing pitch 2 current to feel the effect.
+    * Pitch 3 and pitch 3 current on the default tune will effect higher demand applications. I like to set this to my motors max amps then change pitch 3 as needed.
     * If there is too much current increase over a short pitch distance, this will create board vibration. Smoother current demand curves are less likely to create vibration. More on tuning out vibration below.
 1. Test the pitch tune under higher load to see if there is vibration.  Something like uphill grass is good or accelerating flat out on grass. 
     * If there is vibration decrease the Low Pass Pitch Filter, 0.5 Hz at a time, until you feel that the board is smooth. Around 15-20Hz works for me on a 832Hz balance loop. You may consider a higher value for 1000Hz loop like 20-25Hz.
@@ -40,7 +40,7 @@ The result will generally be board vibration. This is when the board bounces bac
     * Leave the low speed scaling as it is for now.
 1. Carve around to see how it feels. Downhill is the best to test braking roll. Increase and decrease the factors as you see fit. Observe active Roll Kp on the APPUI page.
 1. After you are satisfied with your roll tune, do some low speed circles to see how it feels before adjusting low speed scaling.
-1. I recommend keeping the ERPM values as 3000 and 750 for now. Increase the Maximum Scaler and do some low speed circles again to feel the effect. 500% will get a little intense. I use 350%.
+1. I recommend keeping the ERPM values as 3000 and 750 for now. Adjust the Maximum Scaler and do some low speed circles again to feel the effect. 500% will get a little intense. I use 350%.
 1. After you have found your low speed scaling, test it under a higher load for vibration. I recommend engaging your maximum acceleration roll kp while riding uphill grass at low speed. Adjust the Pitch Filter on the pitch tune if necessary.
 
 ## Surge
