@@ -2,7 +2,7 @@
 by Mike Silberstein (send questions, comments, requests to izzyvesc@gmail.com)
 1. <a href="#what">What Is Trick and Trail Package?</a>
 1. <a href="#purpose">How is Trick and Trail Package different?</a>
-1. <a href="#why">How does this effect the ride</a>
+1. <a href="#why">How does this affect the ride</a>
 1. <a href="#unsupported">What does this package not have?</a>
 
 <a name="what" />
@@ -31,7 +31,7 @@ The solution that Trick and Trail implements can be considered to be multiple pr
 
 <a name="why" />
 
-## How does this effect the ride?
+## How does this affect the ride?
 
 This creates a much smoother ride. For trail riding having a high proportional factor is beneficial to keep the nose and the tail off the ground. But having a single high proportional factor like 25 can make the board feel jerky when going over objects and landing tricks. This is because the board is sensitive at low pitch angles. To solve this we can potentially lower the proportional factor and increase the integral factor to make the board a bit looser. However, adding the integral factor introduces the time related instability and that trottery feeling.
 
@@ -47,5 +47,6 @@ While many features from Float Package are include some are not. Here are those 
 * Darkride. It's cool but it is a lot of code to maintain for something that has minimal practical function.
 * Magic Flywheel. Again, very cool, but not super useful.
 * I term and I filter
+* Reverse Stop
 * Throttle and brake scaling. Perhaps in the future.
 * App Quicksave. Perhaps in the future.
