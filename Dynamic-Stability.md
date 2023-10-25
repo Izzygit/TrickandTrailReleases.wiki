@@ -1,0 +1,51 @@
+# Dynamic Stability
+1. <a href="#what">What does dynamic stability do?</a>
+1. <a href="#why">What is beneficial about dynamic stability?</a>
+1. <a href="#parameters">Parameters</a>
+1. <a href="#tips">Tips</a>
+
+<a name="what" />
+
+## What does dynamic stability do?
+Dynamic stability can increase the current output and pitch rate gain (kp) based on increasing speed or remote throttle input. This allows the board to react faster at higher speeds or whenever you want if the remote is used.
+
+<a name="why" />
+
+## What is benefit of dynamic stability?
+
+* Having a looser tune at low speeds is beneficial for very choppy trails and tricks to prevent the board from overreacting.
+* Having a tighter tune is better at higher speeds so the board reacts at an appropriate speed to prevent nose dip.
+* Using the remote throttle has the added benefit of working with sticky tilt to set persistent stability values. 
+* Allows for a tune that works great for street as well as trails. 
+
+<a name="parameters" />
+
+## Parameters
+
+### Enable Speed Stability (-)
+Set to true to enable speed stability. Stability will start at zero at Minimum ERPM and scale linearly with ERPM until Maximum Stability Scale at Maximum ERPM.
+
+### Enable Throttle Stability (-)
+Set to true to allow stability to be increased with a remote. Maximum throttle in either direction gives maximum stability. Activating this will disable input tilt, but sticky tilt can be used to set persistent stability values. If input tilt is set to a maximum of 10 degrees and sticky values 1 and 2 are 3 and 6 degrees, activating those sticky values will give you 30% and 60% x Stability Maximum Scale, respectively.
+
+### Pitch Current Max Stability (%)
+This is the maximum value that is multiplied by the base current demand at Maximum ERPM or max throttle.
+
+### Pitch Rate Max Stability (%)
+This is the maximum value that is multiplied by Pitch Rate Kp at at Maximum ERPM or max throttle. This factor has a larger effect of board stability than Pitch Current Max Stability.
+
+### Stability Minimum ERPM (ERPM)
+Stablity will start at zero at Minimum ERPM and scale linearly with ERPM until Maximum Stability at Maximum ERPM.
+
+### Stability Maximum ERPM (ERPM)
+Stablity will start at zero at Minimum ERPM and scale linearly with ERPM until Maximum Stability at Maximum ERPM.
+
+### Stability Ramp Rate (%/s)
+Restricts the rate that the stability can change in percent of Stability Maximum Scale per second. This will prevent the board from feeling surgey or nose dipping.
+
+<a name="tips" />
+
+## Tips
+* Since my tune is designed for rough trails it tends to be looser to prevent overreaction but I found it was too loose to keep up with my friends on easy trails or street. In particular, bonks at high speed would be much harder to keep the board level. I would land nose down. Dynamic stability fixed this.
+* Pitch Rate Max Stability has the largest effect on how stable the board feels. 
+* Use the remote throttle to experiment with tunes quickly. 
