@@ -1,5 +1,5 @@
 # AppUI
-![Captureu](https://github.com/Izzygit/TrickandTrailReleases/assets/126716104/1f21b76c-3c26-4efa-8cc6-c64cba3b265f)
+<img src="https://github.com/Izzygit/TrickandTrailReleases/assets/126716104/1f21b76c-3c26-4efa-8cc6-c64cba3b265f" width="500" img align="right">
 
 ## Board State
 
