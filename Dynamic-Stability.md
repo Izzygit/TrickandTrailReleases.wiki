@@ -4,6 +4,9 @@
 1. <a href="#parameters">Parameters</a>
 1. <a href="#tips">Tips</a>
 
+![Capture345](https://github.com/Izzygit/TrickandTrailReleases/assets/126716104/a1279b03-2489-4f6d-8b42-63e621e948ec)
+
+
 <a name="what" />
 
 ## What does dynamic stability do?
