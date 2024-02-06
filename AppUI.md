@@ -12,6 +12,9 @@ Indicates whether the front footpad switches are closed.
 ### ADC1 / ADC2 (V)
 Reports the voltage that is passing through the front footpad switches.
 
+### Last Beep Reason (-)
+Displays the reason a beep is triggered whether or not the beeper is enabled.
+
 ### Voltage (V)
 Indicates filtered battery voltage. This will show voltage dip when drawing current.
 
@@ -60,9 +63,6 @@ This value varies from 0 to 100% based on the entries in TNT Cfg-> Tune Modifier
 ### Last Surge Time (s)
 Reports the seconds since the last surge occurred.
 
-### Last Surge Duration (s)
-Reports the duration of the last surge. Use this value to help tune surge in TNT Cfg-> Tune Modifiers-> Surge.
-
 ### Last Wheelslip Time (s) 
 Reports the seconds since the last time traction was lost.
 
@@ -100,3 +100,52 @@ This is indicates the reason traction control ended.
 
 ### Wheelslip End Acceleration
 This is the acceleration at the end of the traction control cycle.
+
+
+## Surge Debug 
+
+### Surge Start Current (A)
+The average current value that initiated surge
+
+### Start Proportional  (°)
+The difference between the setpoint and the pitch at the start of surge.
+
+### Calc'd Surge Cycle (s)
+The calculated duration of the surge based on the starting pitch.
+
+### Surge End Pitch (°)
+The pitch angle at the end of surge.
+
+### Surge End Setpoint (°)
+Calculated setpoint at the end of surge.
+                    
+### Surge End Trigger (°)
+Reason surge ended. Usually due to pitch angle.
+
+111- Indicates that surge ended due to surge cycle duration.
+
+222- Indicates that traction control ended surge.
+
+### Last Surge Duration (s)
+Reports the duration of the last surge. 
+
+## Trip Debug
+This debug corrects the RT data averages considering ride time vs. time the board is on but at rest.
+
+### Ride Time (min)
+Time the board is in the running state.
+
+### Rest Time (min)
+Time the board is in startup or fault state.
+
+### Speed Avg (mph)
+Corrected average speed for ride time only.
+
+### Current Avg (A)
+Corrected average current for ride time only.
+
+### Power Avg (W)
+Corrected average power for ride time only.
+
+### Efficiency (Wh/mi)
+Same efficiency displayed on RT data located here for convenience.
