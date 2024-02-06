@@ -48,5 +48,4 @@ While many features from Float Package are include some are not. Here are those 
 * Magic Flywheel. Again, very cool, but not super useful.
 * I term and I filter
 * Reverse Stop
-* Throttle and brake scaling. Perhaps in the future.
 * App Quicksave. Perhaps in the future.
