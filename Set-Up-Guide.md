@@ -44,14 +44,7 @@ The result will generally be board vibration. This is when the board bounces bac
 1. After you have found your low speed scaling, test it under a higher load for vibration. I recommend engaging your maximum acceleration roll kp while riding uphill grass at low speed. Adjust the Pitch Filter on the pitch tune if necessary.
 
 ## Surge
-1. Because surge is dependent on your pitch tune, different settings may be required. First enable surge.
-1. I recommend starting on grass for safety. To engage surge, quickly dip the nose. How quickly the nose comes up and for how long surge is engaged, depends on how much weight you commit to your front foot. 
-1. To make it easy to surge you can reduce the Start Angle Speed and the Start Differential. 
-    * If the Start Differential is too low you may engage surge when you don’t need it in bumpy terrain.
-    * If the Start Angle Speed is too low you will engage surge during normal board motions.
-    * You will notice if the board surges too easily, it will click. That is it entering surge only for a split second and immediately exiting. We want to tune the start conditions so surge only starts when we need it. It should give us a good boost of power without these nuisance clicks.
-    * Pay attention to the APPUI screen which will show you when the last surge occurred and how long it surged for. Less than 0.03s is a nuisance. A good surge is .1-.2s.
-1. If surge feels like it is overshooting you too much and you cannot commit enough weight to hold the nose down, you can reduce the Current Margin down to a minimum of 1. If you would like more surge you can increase this number.
+Needs update
 
 ## Traction Control
 1. Enable traction control
