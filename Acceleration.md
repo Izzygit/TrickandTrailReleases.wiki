@@ -1,6 +1,6 @@
 <img src="https://github.com/Izzygit/TrickandTrailReleases/assets/126716104/4c1724ed-5db2-4276-a9f6-7935d4461a87" width="500" img align="right">
 
-# Pitch Control
+# Acceleration
 
 1. <a href="#what">How does pitch control work?</a>
 1. <a href="#why">What is beneficial about surge?</a>
