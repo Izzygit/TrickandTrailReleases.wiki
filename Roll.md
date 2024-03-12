@@ -1,6 +1,6 @@
 <img src="https://github.com/Izzygit/TrickandTrailReleases/assets/126716104/587f4952-dd32-4a05-96d9-4c7cfbaa6c87" width="500" img align="right">
 
-# Roll Control
+# Roll 
 
 1. <a href="#what">How does roll control work?</a>
 1. <a href="#why">What is beneficial about roll control?</a>
