@@ -1,3 +1,5 @@
+
+![Screenshot from 2024-03-21 19-49-42](https://github.com/Izzygit/TrickandTrailReleases/assets/126716104/99055306-a75b-4030-94a7-b07bf9fe6ae0)
 # Surge
 1. <a href="#what">What does surge do?</a>
 1. <a href="#why">What is beneficial about surge?</a>
