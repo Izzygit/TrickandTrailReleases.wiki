@@ -1,3 +1,6 @@
+
+![Screenshot from 2024-03-21 19-49-42](https://github.com/Izzygit/TrickandTrailReleases/assets/126716104/59e706f6-8b3f-4004-a53b-309ba1cb5197)
+
 # High Current
 1. <a href="#what">What does high current do?</a>
 1. <a href="#why">What is beneficial about high current settings?</a>
