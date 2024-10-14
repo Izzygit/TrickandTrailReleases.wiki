@@ -37,32 +37,38 @@ Another limit of traction control is the loop hertz used in the VESC, 832hz for 
 ## Parameters
 
 
-### Wheelslip Acceleration Start (change in ERPM per loop cycle)
+### Start Condition (change in ERPM per loop cycle)
 This is the value that defines when the motor no longer has traction and should enter traction control. More powerful motors and batteries will likely require higher values to prevent nuisance trips when rapidly accelerating or surging. For 15s hypercore setups 35 works well.
 
-### Wheelslip Acceleration End (change in ERPM per loop cycle)
+### Transition Condition (change in ERPM per loop cycle)
 After the board enters traction control the current output goes to zero. This causes a rapid deceleration of the motor. This defines when the initial wheelslip that started traction control has ended. Now we can wait for the motor to receive acceleration from outside forces to indicate that traction has been regained. Values too low will cause traction control to end too late while values too high will leave too soon.
 
-### Wheelslip Margin (change in ERPM per loop cycle)
+### End Condition (change in ERPM per loop cycle)
 This is the amount of acceleration the motor has to experience before exiting traction control. Values too high will leave traction control too late and values too low will leave traction control too soon.
 
-### Wheelslip Scale Acceleration (-)
+### Hold Condition (change in ERPM per loop cycle)
+After a successful traction control there will be a hold period that prevents another traction control event. To exit the hold period the motor acceleration much be below the hold condition. Increasing this value will allow traction control to be more responsive but with some nuisance trips.
+
+### Scale Acceleration (-)
 At lower ERPM the motor is capable of high accelerations. For this reason we apply a scaler to the wheelslip start acceleration value. This value applies linearly, 100% at 0 ERPM to 0% at wheelslip scale ERPM.
 
-
-### Wheelslip Scale ERPM (ERPM)
+### Scale ERPM (ERPM)
 At lower ERPM the motor is capable of higher accelerations. For this reason we apply a scaler to the wheelslip start acceleration value. This value applies linearly, 100% at 0 ERPM to 0% at wheelslip scale ERPM.
 
 <a name="tips" />
 
 ## Tips
-* Current default tunes are for 15s hypercore motor.
+* Current default tunes are for 20s hypercore motor.
 * Larger motors are going to have different acceleration and deceleration profiles due to the weight of the hub and power of the motor.
 * In a situation where you are going to lose traction no matter what, like very steep and loose uphill and downhill, traction control won't help you. It is just not that sophisticated. I believe much more precise hardware would be required to do this would a one wheeled board.
-* There is a situation that causes some unexpected nose dip. When you are landing from being in the air. If you cause a large amount of reverse wheel spin while in the air, you will land with a good amount of tire bite. When you land the reverse wheel spin will switch direction with a large acceleration and this will cause traction control to engage. Because you continue to roll normally the end conditions do not engage. However since wheel spin without motor current is general very predictable the board will detect that something is wrong and the traction control will time out. The result is a quick nose dip that, while not particularly dangerous, you will notice. The best way to avoid this is to keep good control of your wheel spin while in the air and when you stomp the landing make sure you are pushing the nose and tail equally.
-* If Wheelslip Acceleration Start is too low you will notice the motor click when acceleration quickly or surging. To find this limit I tend to start at about 4-8 mph and surge the board, committing my weight to the nose to get the most out of the surge. 
-* To dial in wheel slip acceleration end and wheelslip margin I tend to keep them close together with Margin a little higher than End. If wheelslip acceleration end is too low you might find the board not exiting traction control and seems to basically just turn off. If wheelslip acceleration end is too high you will notice more wheel slipping generally.
+* If Start Condition is too low you will notice the motor click when acceleration quickly or surging. To find this limit I tend to start at about 4-8 mph and surge the board, committing my weight to the nose to get the most out of the surge. Consider modifying the Scale Acceleration and Scale ERPM based on the speed you are activating.
 * I find that the board could turn off at times when I was doing reverse skids (de-weighting and pushing the motor to reverse while moving forward). This is because my stop condition was too quick and easy. I changed to 500 ms and 200 ERPM (from 350ms 300 ERPM), but my front footpad is also custom so it may not be a problem for others.
 * To get a feel for the behavior I recommend testing on grass. Acceleration and decelerate the board while de-weighting to break traction. Flight fins or similar make this easier since you can pull upward on the footpads also.
+* Conditions I have tested extensively:
+  * Situation / Transition Condition / End Condition / Hold Condition 
+  * Safest / 10 / 2 / 2
+  * Also safe but a bit looser landing / 5 / 2 / 2
+  * Better for tricks / 5 / 6 / 2
+  * For 300ms+ air time / 5 / 15 / 2
  
 
