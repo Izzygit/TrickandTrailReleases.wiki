@@ -43,8 +43,11 @@ Stablity will start at zero at Minimum ERPM and scale linearly with ERPM until M
 ### Stability Maximum ERPM (ERPM)
 Stablity will start at zero at Minimum ERPM and scale linearly with ERPM until Maximum Stability at Maximum ERPM.
 
-### Stability Ramp Rate (%/s)
-Restricts the rate that the stability can change in percent of Stability Maximum Scale per second. This will prevent the board from feeling surgey or nose dipping.
+### Stability Ramp Rate Up (%/s)
+Restricts the rate that the stability can change, in percent of Stability Maximum Scale per second, when increasing in speed. This will prevent the board from feeling surgey.
+
+### Stability Ramp Rate Down (%/s)
+Restricts the rate that the stability can change, in percent of Stability Maximum Scale per second, when decreasing in speed. This will prevent the board from feeling nose dippy.
 
 <a name="tips" />
 
@@ -52,3 +55,4 @@ Restricts the rate that the stability can change in percent of Stability Maximum
 * Since my tune is designed for rough trails it tends to be looser to prevent overreaction but I found it was too loose to keep up with my friends on easy trails or street. In particular, bonks at high speed would be much harder to keep the board level. I would land nose down. Dynamic stability fixed this.
 * Pitch Rate Max Stability has the largest effect on how stable the board feels. 
 * Use the remote throttle to experiment with tunes quickly. 
+* Ramp rate down should be much lower than ramp rate up or the nose will feel too dippy when slowing down from high speed.
