@@ -27,7 +27,7 @@ The result will generally be board vibration. This is when the board bounces bac
 1. Test the pitch tune under higher load to see if there is vibration.  Something like uphill grass is good or accelerating flat out on grass. 
     * If there is vibration decrease the Low Pass Pitch Filter, 0.5 Hz at a time, until you feel that the board is smooth. Around 15-20Hz works for me on a 832Hz balance loop. You may consider a higher value for 1000Hz loop like 20-25Hz.
     * If the pitch filter Hz gets below 10, you will likely start to feel the affects of lower responsiveness
-    * To test response I recommend a hard brake. The tail should not spring back up and bounce around. That is overshoot.
+    * To test response I recommend a hard brake. The tail should not spring back up and bounce around. That is overshoot from too much filtering.
 1. Try increasing and decreasing your Kp Rate. This will feel like board stiffness. Doing some bonks can reveal the effect of kp rate pretty well.
 1. Once you have tuned the low pass filter you may find that the board can still exhibit a low frequency vibration. This feels like a bit of jerkiness in the motor but not as noticeable of often as high frequency vibration. We will smooth this out with Kalman factors 1-3 as a final polish to our tune. I suggest you continue to test on grass.
     * In general, Kalman Factor 2 can be kept at zero. This factor applies more weight to the IMU gyro. I have not found this factor to be particularly helpful but I kept it in to provide the user the option to test it out.
