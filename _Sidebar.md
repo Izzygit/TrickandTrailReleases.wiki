@@ -18,7 +18,7 @@
 
 [Dynamic Stability](https://github.com/Izzygit/TrickandTrailReleases/wiki/Dynamic-Stability)
 
-[High Current](https://github.com/Izzygit/TrickandTrailReleases/wiki/9.-High-Current)
+[High Current](https://github.com/Izzygit/TrickandTrailReleases/wiki/High-Current)
 
 [Surge](https://github.com/Izzygit/TrickandTrailReleases/wiki/Surge)
 
