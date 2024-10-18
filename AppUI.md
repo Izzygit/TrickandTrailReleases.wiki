@@ -1,40 +1,52 @@
 # AppUI
-<img src="https://github.com/Izzygit/TrickandTrailReleases/assets/126716104/1f21b76c-3c26-4efa-8cc6-c64cba3b265f" width="500" img align="right">
+<img src="https://github.com/user-attachments/assets/6b81d733-a3bd-4cff-8e01-2cec90888e52" width="500" img align="right">
 
 ## Board State
 
 ### State (-)
-Indicates the board condition. Generally, informs you of the startup, running and fault conditions. Look at this if you are receiving push back to determine why.
+#### DISABLED
+The package is disabled in the specs tab
+#### STARTUP
+Board has just been turned on and is ready to go.
+#### READY
+The board has just been disengaged and is ready to start again. When in the ready state the board will also display last disengage reason: 
+PITCH, ROLL, HALF SWITCH, FULL SWITCH, QUICKSTOP
+#### RUNNING
+Running under normal operation. When in the running state the board will also display the setpoint adjustment current in progress if any: CENTERING, HIGH DUTY, HIGH VOLTAGE, LOW VOLTAGE, HIGH TEMP.
+#### WHEELSLIP
+If traction loss occurs in the running state it will be displayed whether or not traction control is engaged.
 
 ### Switch State (-)
-Indicates whether the front footpad switches are closed.
+Indicates whether the front footpad switches are closed. Off, Half, or On.
 
 ### ADC1 / ADC2 (V)
 Reports the voltage that is passing through the front footpad switches.
 
 ### Last Beep Reason (-)
-Displays the reason a beep is triggered whether or not the beeper is enabled.
+Displays the reason a beep is triggered whether or not the beeper is enabled. Includes: Low Voltage Alert, High Voltage Alert, High FET Temp, High Motor Temp, High Current Beep, Duty Cycle Beep, Foot Sensors, Low Battery, Board Idle, High Current Tone, Duty Cycle Tone, Mid Range Warning, Low Range Warning, FET Temp Recovery, Motor Temp Recovery, Charge Complete.
 
 ### Voltage (V)
-Indicates filtered battery voltage. This will show voltage dip when drawing current.
+Indicates filtered battery voltage. This will show voltage dips when drawing current.
 
 ### Current (A)
 Indicates battery current based on low pass filtered output from the controller.
 
 
-## Tune
+## Tune Modifiers
+This is a section to view the basic function of major tune modifiers to see if they are acting.
 
-### Pitch (degrees)
-Current pitch of the board as reported by the firmware. This includes filters in the App Cfg.
+### Remote Input (%)
+View the output of the remote as it is read by the package.
 
-### Smooth Pitch (degrees)
-Current pitch of the board as reported by the VESC package. This includes additional filters found in TNT Cfg-> Acceleration
+### Setpoint (degrees)
+Any modification to the board level will be displayed here including remote input and tiltback warnings.
 
-### Base Pitch Kp (-)
-This is defined by the current and pitch points entered in TNT Cfg-> Acceleration. This value is the equivalent proportional gain value (kp) that is multiplied by the pitch to produce the base current demand.
-
-### Stability Kp (-)
-This value is applied in addition to the Base Pitch Kp based on speed or throttle stability. Use this value to help tune TNT Cfg-> Tune Modifiers-> Dynamic Stability. 
+### Last Wheelslip Time (hh:mm:ss)
+Used to confirm the function of traction control.
+### Last Surge Time (hh:mm:ss)
+Used to confirm the function of surge.
+### Last Traction Brake (hh:mm:ss)
+Used to confirm the function of traction braking.
 
 ### Stability Rate Kp (-)
 This value is applied in addition to the Pitch Rate Kp based on speed or throttle stability. Use this value to help tune TNT Cfg-> Tune Modifiers-> Dynamic Stability. 
@@ -66,69 +78,6 @@ Reports the seconds since the last surge occurred.
 ### Last Wheelslip Time (s) 
 Reports the seconds since the last time traction was lost.
 
-
-## Wheelslip Debug 
-
-### Start ERPM Factor
-Indicates the factor that is multiplied by the start acceleration to determine if traction is lost. This is defined by Wheelslip Scale Acceleration and Wheelslip Scale ERPM in TNT Cfg->Tune Modifiers-> Traction Control. If traction control is causing nuisance trips during fast acceleration at low ERPM, Wheelslip Scale Accleration and ERPM can be increased. If traction control is not acting fast enough at low ERPM they can be lowered.
-
-### Wheelslip Start Acceleration
-This is the acceleration detected by the controller that initiates traction control. The minimum threshold is defined by Wheelslip Start Acceleration in in TNT Cfg->Tune Modifiers-> Traction Control.
-
-### Wheelslip ERPM
-The ERPM when traction control is initiated.
-
-### Wheelslip Last ERPM
-The ERPM about 300ms before traction control was lost.
-
-### Wheelslip Debug/Last
-This is indicates the reason traction control ended. 
-
-6666 - Indicates you have just completed a drop so we don't want to stay in traction control.
-
-5000 - Error. 500ms time out. There is a problem. For some reason the board could not detect an end to traction control. You may consider setting the parameters back to defaults.
-
-1800 - Fault. Acceleration will often reverse after entering traction control. If this behavior does not act as expected it will time out at 180ms.This can occur is some situations even with correct parameters. 
-
-2000 - Fault. Acceleration should reduce once traction control is engaged. If it does not, time out at 200ms. This is not a common scenario. If this is happening often check your parameters, in particular Wheelslip Acceleration End and Wheelslip Margin.
-
-2222 - Normal reduction in acceleration has occurred.
-
-'### (a number with 2 or 3 digits) - Normal reversal of acceleration after entering traction control. The number indicated is the acceleration that resulted after traction control was engaged.
-
-3333 - Normal directional change of the wheel has occurred to exit traction control.
-
-### Wheelslip End Acceleration
-This is the acceleration at the end of the traction control cycle.
-
-
-## Surge Debug 
-
-### Surge Start Current (A)
-The average current value that initiated surge
-
-### Start Proportional  (°)
-The difference between the setpoint and the pitch at the start of surge.
-
-### Calc'd Surge Cycle (s)
-The calculated duration of the surge based on the starting pitch.
-
-### Surge End Pitch (°)
-The pitch angle at the end of surge.
-
-### Surge End Setpoint (°)
-Calculated setpoint at the end of surge.
-                    
-### Surge End Trigger (°)
-Reason surge ended. Usually due to pitch angle.
-
-111- Indicates that surge ended due to surge cycle duration.
-
-222- Indicates that traction control ended surge.
-
-### Last Surge Duration (s)
-Reports the duration of the last surge. 
-
 ## Trip Debug
 This debug corrects the RT data averages considering ride time vs. time the board is on but at rest.
 
@@ -149,3 +98,6 @@ Corrected average power for ride time only.
 
 ### Efficiency (Wh/mi)
 Same efficiency displayed on RT data located here for convenience.
+
+## Debug
+Several debug sections are available, one at a time, enabled on the Specs tab. These include Tune, Traction Control, Traction Braking, Surge, and Yaw. Please refer to the individual feature sections in the wiki for more detail.
