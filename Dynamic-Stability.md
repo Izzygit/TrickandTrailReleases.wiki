@@ -5,7 +5,7 @@
 1. <a href="#why">What is beneficial about dynamic stability?</a>
 1. <a href="#parameters">Parameters</a>
 1. <a href="#tips">Tips</a>
-
+1. <a href="#debug">Debug</a>
 <a name="what" />
 
 ## What does dynamic stability do?
@@ -55,3 +55,27 @@ Restricts the rate that the stability can change, in percent of Stability Maximu
 * Pitch Rate Max Stability has the largest effect on how stable the board feels. 
 * Use the remote throttle to experiment with tunes quickly. 
 * Ramp rate down should be much lower than ramp rate up or the nose will feel too dippy when slowing down from high speed.
+
+<a name="debug" />
+
+## Debug
+Selecting the Tune Debug on the Specs tab allows for more data to understand your tune.
+<img src="https://github.com/user-attachments/assets/c8cd6b6a-80ce-4612-adf3-2a7e50893d73" width="300" img align="right">
+### Smooth Pitch
+This is board pitch with the inclusion of the filters on the Acceleration tab.
+### Base Pitch Kp (-)
+This is defined by the current and pitch points entered in Acceleration. This value is the equivalent proportional gain value (kp) that is multiplied by the pitch to produce the base current demand.
+
+### Stability Kp (-)
+This value is applied in addition to the Base Pitch Kp based on speed or throttle stability. 
+
+### Stability Rate Kp (-)
+This value is applied in addition to the Pitch Rate Kp based on speed or throttle stability. 
+
+### Roll (degrees)
+Current roll of the board as reported by the firmware. This includes filters in the App Cfg.
+
+### Roll Kp (-)
+The roll kp increases the current demand such that (1 + roll kp) * base current demand = final current demand. To tune this value go to Roll.
+
+
