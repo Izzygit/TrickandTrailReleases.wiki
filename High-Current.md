@@ -1,5 +1,4 @@
-
-![Screenshot from 2024-03-21 19-49-42](https://github.com/Izzygit/TrickandTrailReleases/assets/126716104/59e706f6-8b3f-4004-a53b-309ba1cb5197)
+<img src="https://github.com/user-attachments/assets/3bad0d67-2923-44a1-9ead-51d27eeb724c" width="700" img align="right">
 
 # High Current
 1. <a href="#what">What does high current do?</a>
@@ -36,7 +35,7 @@ The controller will scale the high current threshold from the low duty value to 
 ### High Current Minimum ERPM 
 At lower speeds it is much easier to hit the high current threshold. This value can prevent surge and haptic buzz while doing tricks or slow uphill climbing.
 
-### Haptic Buzz Current Margin (A)
+### FOC Tone Current Margin (A)
 If the motor current exceeds the maximum current threshold minus this current margin, then haptic buzz with engage. A larger value will give an earlier warning before the current limit is reached but may be a nuisance. A value too low may not go off before surge kicks in.
 
 <a name="tips" />
