@@ -1,12 +1,10 @@
-<img src="https://github.com/user-attachments/assets/87932933-fb13-43db-9fc3-0ecdb481f051" width="500" img align="right">
-
 # Traction Control
-1. <a href="#what">What does traction control do?</a>
+1. <a href="#what">What does traction control do?</a> <img src="https://github.com/user-attachments/assets/87932933-fb13-43db-9fc3-0ecdb481f051" width="500" img align="right">
 1. <a href="#why">What is beneficial about traction control?</a>
 1. <a href="#limit">What is the limitations of traction control?</a>
 1. <a href="#parameters">Parameters</a>
 1. <a href="#tips">Tips</a>
-
+1. <a href="#debug">Debug</a>
 
 <a name="what" />
 
@@ -73,4 +71,45 @@ At lower ERPM the motor is capable of higher accelerations. For this reason we a
   * For 300ms+ air time / 5 / 15 / 2
 * Higher balance loop hertz can allow for smoother and faster traction control reactions. I have tested up to 4992Hz on the Little FOCer 3.1/4.0.
  
+<a name="debug" />
 
+## Debug
+<img src="https://github.com/user-attachments/assets/dd348622-6fb8-4099-9773-39846551e5ec" width="300" img align="right">
+
+### Start ERPM Factor
+
+Indicates the factor that is multiplied by the start acceleration to determine if traction is lost. This is defined by Low ERPM Scaler and Scale ERPM. If traction control is causing nuisance trips during fast acceleration at low ERPM, Low ERPM Scaler and Scale ERPM can be increased. If traction control is not acting fast enough at low ERPM they can be lowered.
+
+### Start Acceleration
+This is the acceleration detected by the controller that initiated traction control. The minimum threshold is defined by Start Condition.
+
+### Start ERPM
+The ERPM when traction control is initiated.
+
+### Last ERPM
+The ERPM a short time before traction control was lost.
+
+### End Condition
+This indicates the reason traction control ended. 
+
+0 - Traction control did not end. The board shut off before it had a chance to. If this happened unintentionally you may want to check your End Conditions.
+
+1 - Indicates the acceleration direction of the motor has changed enough to exit traction control.
+
+2 - Indicates the acceleration magnitude of the motor has changed enough to exit traction control.
+
+3 - If the wheel looses traction by spinning in the opposite direction as the longitudinal velocity, end traction control if it is spinning forward again.
+
+4 - The board has exceeded the pitch angle limit.
+
+5 - The traction control duration has exceeded the hard-coded 1 second time out.
+
+6 - Traction braking has engaged.
+
+### Last Duration
+
+The total time the board was in traction control and outputting zero current.
+
+### Wheelslip Count
+
+The number of traction control engagements in the last 5 seconds. This is affected by Hold Condition.
