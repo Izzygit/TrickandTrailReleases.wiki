@@ -48,6 +48,7 @@ If surge lifts the nose, it will return to the original setpoint at this speed. 
 
 ## Debug
 <img src="https://github.com/user-attachments/assets/f3d8243f-68fa-4137-88c2-da5175e0cfbe" width="300" img align="right">
+
 ### Surge Start Current (A)
 The average current value that initiated surge
 
