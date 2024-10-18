@@ -1,4 +1,4 @@
-<img src="https://github.com/Izzygit/TrickandTrailReleases/assets/126716104/13087f75-0efc-4c5b-9887-fb92d676e6d3" width="500" img align="right">
+<img src="https://github.com/user-attachments/assets/cb54f8b2-bb3f-48f8-9bda-ae1fb97dc126" width="500" img align="right">
 
 # Traction Braking
 1. <a href="#what">What does traction braking do?</a>
