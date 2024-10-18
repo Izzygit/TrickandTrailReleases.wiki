@@ -1,5 +1,7 @@
 <img src="https://github.com/user-attachments/assets/3bad0d67-2923-44a1-9ead-51d27eeb724c" width="700" img align="right">
 
+
+
 # High Current
 1. <a href="#what">What does high current do?</a>
 1. <a href="#why">What is beneficial about high current settings?</a>
