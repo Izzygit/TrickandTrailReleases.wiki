@@ -18,6 +18,8 @@
 
 [Dynamic Stability](https://github.com/Izzygit/TrickandTrailReleases/wiki/Dynamic-Stability)
 
+[Safety Alerts](https://github.com/Izzygit/TrickandTrailReleases/wiki/Safety-Alerts)
+
 [High Current](https://github.com/Izzygit/TrickandTrailReleases/wiki/High-Current)
 
 [Surge](https://github.com/Izzygit/TrickandTrailReleases/wiki/Surge)
