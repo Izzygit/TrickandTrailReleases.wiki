@@ -1,11 +1,10 @@
+<img src="https://github.com/user-attachments/assets/4847b982-ddcf-4a29-a61a-bf7277dca318" width="500" img align="right">
+
 # Dynamic Stability
 1. <a href="#what">What does dynamic stability do?</a>
 1. <a href="#why">What is beneficial about dynamic stability?</a>
 1. <a href="#parameters">Parameters</a>
 1. <a href="#tips">Tips</a>
-
-![Capture345](https://github.com/Izzygit/TrickandTrailReleases/assets/126716104/a1279b03-2489-4f6d-8b42-63e621e948ec)
-
 
 <a name="what" />
 
