@@ -114,6 +114,10 @@ The speed that the board will adjust the pitch to achieve the angle above.
 FOC beep will sound once when the voltage is below this threshold.
 
 ### Ancillary Voltage Warnings
+
+#### Reduced Range Threshold (V)
+FOC beep will sound once when the voltage is below this threshold.
+
 #### Low Range Threshold (V)
 FOC beep will sound once when the voltage is below this threshold.
 
