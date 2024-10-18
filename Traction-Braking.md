@@ -1,10 +1,9 @@
-<img src="https://github.com/user-attachments/assets/cb54f8b2-bb3f-48f8-9bda-ae1fb97dc126" width="500" img align="right">
-
 # Traction Braking
-1. <a href="#what">What does traction braking do?</a>
+1. <a href="#what">What does traction braking do?</a><img src="https://github.com/user-attachments/assets/cb54f8b2-bb3f-48f8-9bda-ae1fb97dc126" width="500" img align="right">
 1. <a href="#why">What is beneficial about traction control?</a>
 1. <a href="#parameters">Parameters</a>
 1. <a href="#tips">Tips</a>
+1. <a href="#debug">Debug</a>
 
 <a name="what" />
 
@@ -40,3 +39,39 @@ Traction braking will not activate below this speed. This prevents rapid activat
 * If Minimum Nose Down Angle is set to 0 traction braking can always be active with no need for a remote.
  
 
+<a name="debug" />
+
+## Debug
+<img src="https://github.com/user-attachments/assets/cb54f8b2-bb3f-48f8-9bda-ae1fb97dc126" width="500" img align="right">
+
+### Duty Filtered
+When slowing down with traction braking engaged the duty will reduce to zero. Once it hits zero traction braking is forced to disengage so the board can continue to actively balance. This parameter allows you to monitor duty.
+
+### Max Acceleration
+Tracks the maximum acceleration during traction braking. Resets 5 seconds after no traction braking occurs.
+
+### Min ERPM
+Tracks the minimum ERPM during traction braking. Resets 5 seconds after no traction braking occurs.
+
+### Max ERPM
+Tracks the maximum ERPM during traction braking. Resets 5 seconds after no traction braking occurs.
+
+### End Condition
+Displays the last 5 reasons for traction braking to end. This will continuously scrolling from right to left. Resets 5 seconds after no traction braking occurs.
+
+1 - Remote input angle does not meet the minimum requirement.
+
+2 - Not in braking position
+
+3 - The minimum duty cycle has been reached
+
+4 - The minimum brake current has been reached
+
+5 - The minimum ERPM has been reached
+
+
+### Total Duration
+Tracks the total time in traction braking. Resets 5 seconds after no traction braking occurs.
+
+### Brake Count
+Tracks how many times we have entered traction braking. Resets 5 seconds after no traction braking occurs.
