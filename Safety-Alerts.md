@@ -128,7 +128,8 @@ If the board tilts back from an alert and the alert is cleared, the board will r
 <a name="tips" />
 
 ## Tips
-* Ancillary voltage warnings will only sounds once. If you use the write button on the VESC package this will reset and sound again.
+* Ancillary voltage warnings will only sound once. If you use the write button on the VESC package this will reset and sound again.
 * Beep on write only works when the board is not in run state because this would cause a sudden disengage.
 * High temperature alerts will actually start 3 degrees below the temperature setpoints in the motor configuration.
-
+* The idle tone will only sound during certain conditions. If the board is not charging and the app configuration is set to always on, always off, or toggle only, the idle beep will sound after 30 minutes. It will continue to sound until the board voltage drops 1 volt. If the app configuration is set to 
+auto-off after X minutes/hours, the idle beep will only sound if the voltage has dropped 1 volt to indicate an unusual situation that requires attention. It will stop idle beep after dropping another 1 volt.
