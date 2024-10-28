@@ -16,6 +16,8 @@ Alerts come in the form of FOC tones and board tiltback. FOC tones are sounds pr
 
 ## FOC Tone Alerts
 
+**WARNING: FOC Tones are applied outside the VESC package, so the resulting current from the sum of throttle demand and FOC tones may exceed the Absolute Maximum Motor Current configured in the motor configuration. If this is triggered the VESC will fault and stability will be lost immediately. To avoid this the Absolute Maximum Motor Current should be set sufficiently high to avoid this fault. Testing with the Little Focer 3.1/4.0 at 150 max motor amps and 180 abs max motor amps did not yield any faults. Mosfets with a higher peak current may require a higher abs max.**
+
 Of the FOC tone alerts, there are two main categories : FOC tones and FOC beeps. FOC tones are primary alerts that have individually configurable volume and note frequencies. FOC beeps have predetermined note frequencies and they all share one volume parameter.
 
 * FOC Tones
