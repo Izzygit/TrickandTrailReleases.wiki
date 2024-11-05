@@ -45,3 +45,24 @@ Below this speed yaw gain will not act.
 * Be very careful with high braking yaw kp as a value of 1 can completely remove braking current.
 * If the board is feeling kind of stale and not playful enough increase you yaw kp at high pitch angles (i.e. 15+ degrees).
 * Yaw kp's can effect board vibration and high values might require your to tune the pitch kalman filter.
+
+## Debug
+<img src="https://github.com/user-attachments/assets/acf7f2e4-6de8-4d3d-af7a-05535f4171b7" width="300" img align="right">
+
+### Yaw Angle (degrees)
+The current yaw angle.
+
+### ERPM Scaler (-)
+Speed scaler, currently only reads as 0 when under minimum ERPM and 1 when over.
+
+### Yaw Change (degrees/s)
+The current yaw change detected. This is the value that will affect the strength of the yaw reaction. 
+
+### Maximum Yaw Change (degree/s)
+This is the maximum yaw change measured since the board was last disengaged. Use this to tune your Yaw section and understand how hard you apply yaw to the board.
+
+### Yaw Kp (-)
+This is the gain determined from the Yaw section and the current yaw change. Changing the Yaw section will affect this.
+
+### Maximum Yaw Kp (-)
+This is the maximum yaw kp produced since the board was last disengaged. Use this to tune your Yaw section and determine the appropriate kp for the ride feel you want.
