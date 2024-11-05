@@ -1,5 +1,5 @@
 # Traction Braking
-1. <a href="#what">What does traction braking do?</a><img src="https://github.com/user-attachments/assets/cb54f8b2-bb3f-48f8-9bda-ae1fb97dc126" width="500" img align="right">
+1. <a href="#what">What does traction braking do?</a><img src="https://github.com/user-attachments/assets/ed4b2cf6-601a-4464-9f6a-d085218c375d" width="700" img align="right">
 1. <a href="#why">What is beneficial about traction control?</a>
 1. <a href="#parameters">Parameters</a>
 1. <a href="#tips">Tips</a>
@@ -42,7 +42,7 @@ Traction braking will not activate below this speed. This prevents rapid activat
 <a name="debug" />
 
 ## Debug
-<img src="https://github.com/user-attachments/assets/cb54f8b2-bb3f-48f8-9bda-ae1fb97dc126" width="500" img align="right">
+<img src="https://github.com/user-attachments/assets/0e2eb2fe-7ff4-409f-8725-984edc4ab534" width="300" img align="right">
 
 ### Duty Filtered
 When slowing down with traction braking engaged the duty will reduce to zero. Once it hits zero traction braking is forced to disengage so the board can continue to actively balance. This parameter allows you to monitor duty.
