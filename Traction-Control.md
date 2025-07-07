@@ -37,7 +37,16 @@ This method of traction control only works for a motor that is accelerating. Whe
 This is the value that defines when the motor no longer has traction and should enter traction control. This is measured in ERPM/ms to represent the acceleration of the motor (change in speed over time). More powerful motors and batteries will likely require higher values to prevent nuisance trips when rapidly accelerating or surging. For 20s hypercore setups 29 works well.
 
 ### ERPM Filter Frequency (Hz)
-It is necessary to filter the ERPM to maintain traction control over longer periods of time. Higher filter frequencies will make the start and end conditions more sensative and slightly easier to trigger. Lower frequencies can provide a smoother start and prevent the board from exiting traction control early. Frequencies below 15 Hz are likely to cause a significant delay to the feature that is undesirable.
+It is necessary to filter the ERPM to maintain traction control over longer periods of time. Higher filter frequencies will make the start and end conditions more sensitive and slightly easier to trigger. Lower frequencies can provide a smoother start and prevent the board from exiting traction control early. Frequencies below 15 Hz are likely to cause a significant delay to the feature that is undesirable.
+
+### ERPM Rate Limit (ERPM/ms)
+Tracking ERPM is a separate variable that monitors the rider's longitudinal velocity. This ERPM is limited in the rate it can change by ERPM Rate Limit to better match the rider's velocity when the wheel slips.
+
+### ERPM Exclusion Rate (ERPM/ms)
+Tracking ERPM is a separate variable that monitors the rider's longitudinal velocity. This ERPM excludes rate changes that are larger than ERPM Exclusion Rate because this acceleration is likely from a wheel slip and should not be included in rider velocity.
+
+### ERPM Margin (ERPM)
+If the wheel is accelerating beyond Start Condition and the actual ERPM is greater than Tracking ERPM + ERPM Margin, traction control can engage.
 
 ### Transition Condition (ERPM per ms)
 After the board enters traction control the current output goes to zero. This causes a rapid deceleration of the motor. This defines when the initial wheelslip that started traction control has ended. Now we can wait for the motor to receive acceleration from outside forces to indicate that traction has been regained. Values too low will cause traction control to end too late while values too high will leave too soon. As you raise this condition you should feel less tire bite and softer landings.
@@ -76,18 +85,17 @@ At lower ERPM the motor is capable of higher accelerations. For this reason we a
 ## Debug
 <img src="https://github.com/user-attachments/assets/dd348622-6fb8-4099-9773-39846551e5ec" width="300" img align="right">
 
-### Start ERPM Factor
+### Tracking ERPM
+A live value of the tracking ERPM which is an indicator of the rider velocity.
 
-Indicates the factor that is multiplied by the start acceleration to determine if traction is lost. This is defined by Low ERPM Scaler and Scale ERPM. If traction control is causing nuisance trips during fast acceleration at low ERPM, Low ERPM Scaler and Scale ERPM can be increased. If traction control is not acting fast enough at low ERPM they can be lowered.
+### Tracking ERPM Start
+The tracking ERPM when traction control was initiated.
 
-### Start Acceleration
-This is the acceleration detected by the controller that initiated traction control. The minimum threshold is defined by Start Condition.
+### Actual ERPM Start
+The actual ERPM when traction control is initiated.
 
-### Start ERPM
-The ERPM when traction control is initiated.
-
-### Last ERPM
-The ERPM a short time before traction control was lost.
+### Actual ERPM Last
+The actual ERPM a short time before traction control was lost.
 
 ### End Condition
 This indicates the reason traction control ended. 
