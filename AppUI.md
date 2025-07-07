@@ -43,42 +43,14 @@ Any modification to the board level will be displayed here including remote inpu
 
 ### Last Wheelslip Time (hh:mm:ss)
 Used to confirm the function of traction control.
+
 ### Last Surge Time (hh:mm:ss)
 Used to confirm the function of surge.
+
 ### Last Traction Brake (hh:mm:ss)
 Used to confirm the function of traction braking.
 
-### Stability Rate Kp (-)
-This value is applied in addition to the Pitch Rate Kp based on speed or throttle stability. Use this value to help tune TNT Cfg-> Tune Modifiers-> Dynamic Stability. 
-
-### Roll (degrees)
-Current roll of the board as reported by the firmware. This includes filters in the App Cfg.
-
-### Roll Kp (-)
-The roll kp increases the current demand such that (1 + roll kp) * base current demand = final current demand. To tune this value go to TNT Cfg-> Roll.
-
-
-## Tune Modifiers
-
-### Remote Input
-Reports the current throttle value. If this is not reporting correctly you may have to re configure your remote on the App Cfg.
-
-### Setpoint
-The current setpoint that the board is controlling to. Zero degrees by default. 
-
-### RemoteTilt Setpoint
-The current setpoint that the remote is making the board control to. Configure this in TNT Cfg->Ride Tiltback.
-
-### Relative Stability
-This value varies from 0 to 100% based on the entries in TNT Cfg-> Tune Modifiers-> Dynamic Stability. 
-
-### Last Surge Time (s)
-Reports the seconds since the last surge occurred.
-
-### Last Wheelslip Time (s) 
-Reports the seconds since the last time traction was lost.
-
-## Trip Debug
+## Trip
 This debug corrects the RT data averages considering ride time vs. time the board is on but at rest.
 
 ### Ride Time (min)
@@ -87,17 +59,35 @@ Time the board is in the running state.
 ### Rest Time (min)
 Time the board is in startup or fault state.
 
-### Speed Avg (mph)
-Corrected average speed for ride time only.
+### Distance (mi)
+Distance traveled since the last shutdown or reset.
+
+### Efficiency (Wh/mi)
+Same efficiency displayed on RT data located here for convenience.
 
 ### Current Avg (A)
 Corrected average current for ride time only.
 
-### Power Avg (W)
-Corrected average power for ride time only.
+### Speed Avg (mph)
+Corrected average speed for ride time only.
 
-### Efficiency (Wh/mi)
-Same efficiency displayed on RT data located here for convenience.
+### Max Carve Chain (-)
+The yaw of the board is monitored for carving. A carve chain ends if input is not received in 3 seconds.
+
+### Carve per Mile (# per mi)
+The number of carves divided by the distance traveled
+
+### Roll Average (degrees)
+On each carve the maximum roll angle is monitored and averaged with the maximum roll angle from previous carves.
+
+### Yaw Average (degrees/s)
+On each carve the maximum yaw change is monitored and averaged with the maximum yaw change from previous carves.
+
+### Max Air Time (s)
+Maximum air time determined by traction control.
+
+### Air Time Total (-)
+A counter that adds up air time events greater than 100 ms, as determined by traction control
 
 ## Debug
 Several debug sections are available, one at a time, enabled on the Specs tab. These include Tune, Traction Control, Traction Braking, Surge, and Yaw. Please refer to the individual feature sections in the wiki for more detail.
