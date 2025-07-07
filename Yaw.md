@@ -10,7 +10,7 @@
 <a name="what" />
 
 ## How does yaw control work?
-There is a similar control curve for yaw like the one for pitch and roll. The yaw curve serves to modify the current demand from our pitch throttle curve. In this way it can increase or decrease current demand as the yaw of the board increases. \
+There is a similar control curve for yaw like the one for pitch and roll. The yaw curve serves to modify the current demand from our pitch throttle curve. In this way it can increase or decrease current demand as the yaw of the board increases. 
 
 Yaw differs from pitch and roll in that pitch and roll are static positions. Yaw angle is in relation to the previous position. For this reason, yaw is measured in degrees per second instead of just degrees.
 
@@ -26,6 +26,9 @@ Yaw differs from pitch and roll in that pitch and roll are static positions. Yaw
 
 ### Accelerating vs. Braking
 Because we always want the board to accelerate into yaw, different behaviors are required for accelerating vs. braking. Braking requires the Yaw Kp to act against the current demand to reduce braking force. As such braking kp values should typically be lower than accelerating values. Care should be taken with high braking yaw kp since a kp of 1 can technically remove all current demand and should be avoided.
+
+### Yaw Rate Kp (-)
+This is a proportional gain applied to the yaw component of the gyro. Higher values will increase the board stiffness when yaw is applied, making carving feel more springy. A values of 1 produces the original gyro behavior from package versions before 1.6. A value of zero removes yaw stiffness.
 
 ### Yaw Kp 1-3 (-)
 These kp values modify the current demand on a percentage basis. (i.e. 0.5 yaw kp while accelerating will modify 10A output to 15A). Each yaw kp is applied at its associated yaw angle. Kp's are scaled linearly between angles. (i.e. kp of 0.5 will be produced at the angle halfway between kp1=0 and kp2=1. Kp values must be increasing or they will be disregarded.
