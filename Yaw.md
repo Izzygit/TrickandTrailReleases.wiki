@@ -55,17 +55,17 @@ Below this speed yaw gain will not act.
 ### Yaw Angle (degrees)
 The current yaw angle.
 
-### ERPM Scaler (-)
-Speed scaler, currently only reads as 0 when under minimum ERPM and 1 when over.
-
 ### Yaw Change (degrees/s)
 The current yaw change detected. This is the value that will affect the strength of the yaw reaction. 
 
 ### Maximum Yaw Change (degree/s)
 This is the maximum yaw change measured since the board was last disengaged. Use this to tune your Yaw section and understand how hard you apply yaw to the board.
 
-### Yaw Kp (-)
+### Yaw Change Kp (-)
 This is the gain determined from the Yaw section and the current yaw change. Changing the Yaw section will affect this.
 
-### Maximum Yaw Kp (-)
-This is the maximum yaw kp produced since the board was last disengaged. Use this to tune your Yaw section and determine the appropriate kp for the ride feel you want.
+### Yaw Rate (degree/s)
+This is the yaw component of the gyro.
+
+### Yaw Rate Current (A)
+This is the current applied by the yaw gyro.
